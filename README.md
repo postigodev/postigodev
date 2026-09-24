@@ -6,7 +6,7 @@
 
 *I build software across backend systems, automation, dev tools, desktop apps, browser extensions, and the web.* 
 
-\> [postigo.sh](https://postigo.sh), [movies](https://letterboxd.com/postigovich/), [books](https://hardcover.app/@postigo)
+\> [postigo.sh](https://postigo.sh), [movies](https://letterboxd.com/postigovich/), [books](https://hardcover.app/@postigo), [chess](https://www.chess.com/member/osintaxis)
 
 </div>
 
