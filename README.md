@@ -17,7 +17,7 @@
 * [cimax](https://github.com/postigodev/cimax-platform) modernized operations app with better queries, caching, migrations, and background jobs.
 * [sendo](https://github.com/postigodev/sendo) Windows tool for Spotify routing and Fire TV control with Rust, Tauri, and ADB.
 * [hwang2026](https://github.com/postigodev/hwang2026-reproduction) Independent reproduction and covariate alignment audit of Hwang et al. (2026)
-* [hilfer](https://github.com/postigodev/hilfer-workstation)
+* [hilfer](https://github.com/postigodev/hilfer-workstation) interactive institutional horror experience set inside a contaminated corporate operating system.
 * [trama](https://github.com/postigodev/trama) local music queue that ranks tracks from listening history.
 * [tierzo](https://github.com/postigodev/tierzo) AI tier-list builder that keeps item identity stable through edits and regeneration.
 * [brum](https://github.com/postigodev/brumaire) browser tool for extending short H.264/AAC loops without re-encoding the video.
