@@ -19,6 +19,7 @@
 * [hwang2026](https://github.com/postigodev/hwang2026-reproduction) Independent reproduction and covariate alignment audit of Hwang et al. (2026)
 * [hilfer](https://github.com/postigodev/hilfer-workstation) interactive institutional horror experience set inside a contaminated corporate operating system.
 * [trama](https://github.com/postigodev/trama) local music queue that ranks tracks from listening history.
+* [confecci](https://github.com/postigodev/confecci) procedural wallpaper generator to custom my desktop
 * [tierzo](https://github.com/postigodev/tierzo) AI tier-list builder that keeps item identity stable through edits and regeneration.
 * [brum](https://github.com/postigodev/brumaire) browser tool for extending short H.264/AAC loops without re-encoding the video.
 * [vidpeek](https://github.com/postigodev/vidpeek) typed Node.js and FFmpeg tooling for generating useful video previews.
